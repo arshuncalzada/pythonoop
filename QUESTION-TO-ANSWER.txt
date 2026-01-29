@@ -1,11 +1,23 @@
 1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
 
-- I chose a Library Book Management System because it naturally fits OOP concepts where books and libraries are real-world objects. The Book class represents individual books with attributes like title, author, and available copies, while the Library class manages multiple books as a collection. I included methods like borrow_book() and return_book() because these are common operations people do with library books. This design makes sense because each class has a clear purpose - Book handles individual book operations while Library handles the overall collection management.
+- I chose a Library Book Management System because it naturally fits OOP concepts where books and libraries are real-world objects. 
+The Book class represents individual books with attributes like title, author, and available copies, while the Library class manages multiple books as a collection. 
+I included methods like borrow_book() and return_book() because these are common operations people do with library books. 
+This design makes sense because each class has a clear purpose.
+Book handles individual book operations while Library handles the overall collection management.
 
 2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
 
-- The program gets input from users when they type things like book titles, borrower names, and menu choices throughout the different options. I used try-except blocks to catch errors like when someone types letters instead of numbers or leaves fields empty. For example, if someone tries to borrow a book but doesn't type their name, the ValueError exception catches it and shows a friendly error message instead of crashing. This makes the program safer because it handles mistakes smoothly and tells users what went wrong so they can try again.
+- The program gets input from users when they type things like book titles, borrower names, and menu choices throughout the different options. 
+I used try-except blocks to catch errors like when someone types letters instead of numbers or leaves fields empty. 
+For example, if someone tries to borrow a book but doesn't type their name, 
+the ValueError exception catches it and shows a friendly error message instead of crashing. 
+This makes the program safer because it handles mistakes smoothly and tells users what went wrong so they can try again.
 
 3.Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
 
-- One limitation is that the program doesn't save any data, so when you close it, all the books and borrowing records disappear completely. This could be improved by adding file handling or a database to store information permanently between sessions. Another improvement would be adding a User class to track individual library members with their borrowing history and limits. We could also add inheritance by creating different types of books like TextBook or Novel that inherit from the Book class with special features.
+- One limitation is that the program doesn't save any data, so when you close it, all the books and borrowing records disappear completely. 
+This could be improved by adding file handling or a database to store information permanently between sessions. 
+Another improvement would be adding a User class to track individual library members with their borrowing history and limits. 
+We could also add inheritance by creating different types of books like TextBook 
+or Novel that inherit from the Book class with special features.
